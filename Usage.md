@@ -53,7 +53,7 @@
     Adding a subview (Click):
 ```
 
-![Adding a subview](./screenshots/windowing-addsubview.gif)
+![Adding a subview](../screenshots/windowing-addsubview.gif)
 
 
 ```
