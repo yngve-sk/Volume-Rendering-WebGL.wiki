@@ -1,5 +1,3 @@
-# In-browser medical volume renderer
-
 ## Table of contents:
 
 * [Loading a dataset](#DatasetLoading)
