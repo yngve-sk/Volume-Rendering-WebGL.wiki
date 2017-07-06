@@ -43,7 +43,7 @@
     Loading a dataset:
 ```
 
-![Adding a subview](./screenshots/dataset-load.gif)
+![Adding a subview](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/dataset-load.gif)
 
 
 ## [Windowing Operations<a name="WindowingOperations"></a>](#WindowingOperations)
@@ -60,7 +60,7 @@
     Removing a subview (Click):
 ```
 
-![Removing a subview](./screenshots/windowing-removesubview.gif)
+![Removing a subview](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/windowing-removesubview.gif)
   
 ## <a name="Linking"></a>
 
@@ -68,21 +68,21 @@
     Linking properties between subviews (Click, move and click):
 ```
 
-![Linking properties](./screenshots/windowing-linkingprops.gif)
+![Linking properties](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/windowing-linkingprops.gif)
   
 ## <a name="LocalVsGlobal"></a>
 ```
     Setting properties to global (Click to toggle):
 ```
 
-![Toggle global](./screenshots/windowing-toggleglobal.gif)
+![Toggle global](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/windowing-toggleglobal.gif)
 
 ## <a name="SelectSubview"></a>
 ```
     Selecting a local subview (Click to select):
 ```
 
-![Selecting a subview](./screenshots/windowing-selectsubview.gif)
+![Selecting a subview](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/windowing-selectsubview.gif)
   
   
 ## [Volume Appearance<a name="VolumeAppearance"></a>](#VolumeAppearance)
@@ -93,56 +93,56 @@
     Adjusting opacity (Drag)
 ```
 
-![Adjust opacity](./screenshots/tf-adjustopacity.gif)
+![Adjust opacity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/tf-adjustopacity.gif)
 
 # <a name="AddPoint"></a>
 ```
     Adding a control point (Click)
 ```
 
-![Adjust opacity](./screenshots/tf-addcontrolpoint.gif)
+![Adjust opacity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/tf-addcontrolpoint.gif)
 
 # <a name="DeletePoint"></a>
 ```
     Deleting a control point (Double click)
 ```
 
-![Adjust opacity](./screenshots/tf-delete.gif)
+![Adjust opacity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/tf-delete.gif)
 
 # <a name="DropPoint"></a>
 ```
     Dropping a control point (Single click)
 ```
 
-![Adjust opacity](./screenshots/tf-drop.gif)
+![Adjust opacity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/tf-drop.gif)
 
 # <a name="AddCGControlPoint"></a>
 ```
     Adding a color gradient control point (Click on the gradient below)
 ```
 
-![Adjust opacity](./screenshots/tf-addcgcontrolpoint.gif)
+![Adjust opacity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/tf-addcgcontrolpoint.gif)
 
 # <a name="DeleteCGControlPoint"></a>
 ```
     Deleting gradient control point (Click on the cross below the control point)
 ```
 
-![Adjust opacity](./screenshots/tf-deletecgcontrolpoint.gif)
+![Adjust opacity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/tf-deletecgcontrolpoint.gif)
 
 # <a name="MoveCGControlPoint"></a>
 ```
     Moving a color gradient control point (Drag a triangle)
 ```
 
-![Adjust opacity](./screenshots/tf-movecgcontrolpoint.gif)
+![Adjust opacity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/tf-movecgcontrolpoint.gif)
 
 # <a name="ChangeCGControlPoint"></a>
 ```
     Changing color of a color gradient control point (Double-Click on triangle & select color)
 ```
 
-![Adjust opacity](./screenshots/tf-changecgcontrolpoint.gif)
+![Adjust opacity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/tf-changecgcontrolpoint.gif)
 
 ## <a name="Histogram"></a> Histogram And Thresholds
 
@@ -151,19 +151,19 @@
 ```
     Surface weighting (Higher weighting = more prominent surfaces and less prominent non-surfaces)
 ```
-![Surface Weighting](./screenshots/histo-surfaceweighting.gif)
+![Surface Weighting](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/histo-surfaceweighting.gif)
 
 <a name="OverallVisibility"></a>
 ```
     Modifying overall visibility (It is useful to adjust this UP and surface weighting is adjusted up)
 ``` 
-![Overall visibility](./screenshots/histo-overallopacity.gif)
+![Overall visibility](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/histo-overallopacity.gif)
 
 <a name="HistogramThreshold"></a>
 ```
     Histogram & Thresholds (Drag slider to adjust displayed range of isovalues)
 ```
-![Histogram and thresholds](./screenshots/histo-thresholds.gif)
+![Histogram and thresholds](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/histo-thresholds.gif)
 
 # [Lighting<a name="Lighting"></a>](#Lighting)
 <a name="Intensity"></a>
@@ -171,42 +171,42 @@
 Adjust intensity (Adjusts all light components)
 ```
 
-![Intensity](./screenshots/lights-overallintensity.gif)
+![Intensity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/lights-overallintensity.gif)
 
 <a name="LightThreshold"></a>
 ```
 Lighting range (select which isovalues to apply lighting to)
 ```
 
-![Intensity](./screenshots/lights-threshold.gif)
+![Intensity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/lights-threshold.gif)
 
 <a name="Ambient"></a>
 ```
 Adjust ambient (High ambience makes color more prominent)
 ```
 
-![Intensity](./screenshots/lights-ambient.gif)
+![Intensity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/lights-ambient.gif)
 
 <a name="Diffuse"></a>
 ```
 Adjust diffuse lighting
 ```
 
-![Intensity](./screenshots/lights-diffuse.gif)
+![Intensity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/lights-diffuse.gif)
 
 <a name="Specular"></a>
 ```
 Adjust specular lighting 
 ```
 
-![Intensity](./screenshots/lights-specular.gif)
+![Intensity](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/lights-specular.gif)
 
 # [Camera<a name="Camera"></a>](#Camera)
 ```
 Toggle ortho and perspective
 ```
 
-![Camera interaction](./screenshots/camera-toggle.gif)
+![Camera interaction](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/camera-toggle.gif)
 
 ## [Interacting<a name="Interacting"></a>](#Interacting)
 
@@ -217,16 +217,16 @@ Toggle ortho and perspective
 Camera operations - (Move, rotate, zoom)
 ```
 
-![Camera interaction](./screenshots/interact-camera.gif)
+![Camera interaction](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/interact-camera.gif)
 <a name="#InteractSlicer"></a>
 ```
 Slicing the volume (Drag a slice along the edges of the box)
 ```
 
-![Camera interaction](./screenshots/interact-slicer.gif)
+![Camera interaction](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/interact-slicer.gif)
 
 <a name="#SelectRay"></a>
 ```
 Selecting a ray
 ```
-![Camera interaction](./screenshots/interact-ray.gif)
+![Camera interaction](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/interact-ray.gif)
