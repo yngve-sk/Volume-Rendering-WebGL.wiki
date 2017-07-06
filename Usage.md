@@ -43,7 +43,7 @@
     Loading a dataset:
 ```
 
-![Adding a subview](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/dataset-load.gif)
+![Loading a dataset](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/dataset-load.gif)
 
 
 ## [Windowing Operations<a name="WindowingOperations"></a>](#WindowingOperations)
@@ -53,7 +53,7 @@
     Adding a subview (Click):
 ```
 
-![Adding a subview](../tree/master/screenshots/windowing-addsubview.gif)
+![Adding a subview](https://raw.githubusercontent.com/yngve-sk/Volume-Rendering-WebGL/master/screenshots/windowing-addsubview.gif)
 
 
 ```
